@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1734433732">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="vgaDrawMouse_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="vgaDrawMouse_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="vgaDrawMouse.vdi"/>
+  <File Type="BG-DRC" Name="vgaDrawMouse.drc"/>
+  <File Type="BG-BGN" Name="vgaDrawMouse.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="vgaDrawMouse.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="vgaDrawMouse.ltx"/>
+  <File Type="RBD_FILE" Name="vgaDrawMouse.rbd"/>
+  <File Type="NPI_FILE" Name="vgaDrawMouse.npi"/>
+  <File Type="RNPI_FILE" Name="vgaDrawMouse.rnpi"/>
+  <File Type="CFI_FILE" Name="vgaDrawMouse.cfi"/>
+  <File Type="RCFI_FILE" Name="vgaDrawMouse.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="vgaDrawMouse_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="vgaDrawMouse_boot.pdi"/>
+  <File Type="PDI-FILE" Name="vgaDrawMouse.pdi"/>
+  <File Type="BITSTR-MMI" Name="vgaDrawMouse.mmi"/>
+  <File Type="BITSTR-BMM" Name="vgaDrawMouse_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="vgaDrawMouse.nky"/>
+  <File Type="BITSTR-RBT" Name="vgaDrawMouse.rbt"/>
+  <File Type="BITSTR-MSK" Name="vgaDrawMouse.msk"/>
+  <File Type="BG-BIN" Name="vgaDrawMouse.bin"/>
+  <File Type="BG-BIT" Name="vgaDrawMouse.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="vgaDrawMouse_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="vgaDrawMouse_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="vgaDrawMouse_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="vgaDrawMouse_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="vgaDrawMouse_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="vgaDrawMouse_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="vgaDrawMouse_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="vgaDrawMouse_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="vgaDrawMouse_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="vgaDrawMouse_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="vgaDrawMouse_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="vgaDrawMouse_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="vgaDrawMouse_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="vgaDrawMouse_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="vgaDrawMouse_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="vgaDrawMouse_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="vgaDrawMouse_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="vgaDrawMouse_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="vgaDrawMouse_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="vgaDrawMouse_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="vgaDrawMouse_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="vgaDrawMouse_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="vgaDrawMouse_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="vgaDrawMouse_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="vgaDrawMouse_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="vgaDrawMouse_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="vgaDrawMouse_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="vgaDrawMouse_drc_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="vgaDrawMouse_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="vgaDrawMouse_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="vgaDrawMouse_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="vgaDrawMouse_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="vgaDrawMouse_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="vgaDrawMouse_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="vgaDrawMouse_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="vgaDrawMouse_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="vgaDrawMouse_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="vgaDrawMouse_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="vgaDrawMouse_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="vgaDrawMouse_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="vgaDrawMouse_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="vgaDrawMouse_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="vgaDrawMouse_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="vgaDrawMouse_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="vgaDrawMouse_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="vgaDrawMouse_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="vgaDrawMouse_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="vgaDrawMouse_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="vgaDrawMouse_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="vgaDrawMouse_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="vgaDrawMouse_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="vgaDrawMouse.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="vgaDrawMouse_methodology_drc_opted.rpt"/>
+  <File Type="OPT-DRC" Name="vgaDrawMouse_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="vgaDrawMouse_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="vgaDrawMouse_timing_summary_init.rpt"/>
+  <File Type="REPORTS-TCL" Name="vgaDrawMouse_reports.tcl"/>
+  <File Type="PA-TCL" Name="vgaDrawMouse.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/new/ps2_mouse.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/ps2_signal.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/ps2_signal_map.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/ps2_validator.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/clockDivider.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/oldsrc/sources_1/new/clockDivider.sv"/>
+        <Attr Name="ImportTime" Val="1733755367"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/screenRam.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/oldsrc/sources_1/new/screenRam.sv"/>
+        <Attr Name="ImportTime" Val="1733847983"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/vgaDriver.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/oldsrc/sources_1/new/vgaDriver.sv"/>
+        <Attr Name="ImportTime" Val="1733845409"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/vgaDrawMouse.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/oldsrc/sources_1/new/vgaDrawMouse.sv"/>
+        <Attr Name="ImportTime" Val="1734023721"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/mouseInterface.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/oldsrc/sources_1/new/mouseInterface.sv"/>
+        <Attr Name="ImportTime" Val="1734023316"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/new/vgaDraw.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/oldsrc/sources_1/new/vgaDraw.sv"/>
+        <Attr Name="ImportTime" Val="1733911593"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="vgaDrawMouse"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/new/vga.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/oldsrc/constrs_1/new/vga.xdc"/>
+        <Attr Name="ImportTime" Val="1734023674"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TargetConstrsFile" Val="$PSRCDIR/constrs_1/imports/new/vga.xdc"/>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/vgaDrawMouse.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

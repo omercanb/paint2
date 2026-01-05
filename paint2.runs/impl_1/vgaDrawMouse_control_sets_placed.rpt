@@ -1,0 +1,93 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
+| Date         : Tue Dec 17 11:12:00 2024
+| Host         : 4795eaf7f3e0 running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_control_sets -verbose -file vgaDrawMouse_control_sets_placed.rpt
+| Design       : vgaDrawMouse
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    15 |
+|    Minimum number of control sets                        |    15 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    57 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    15 |
+| >= 0 to < 4        |     3 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     4 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     6 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              89 |           39 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              66 |           21 |
+| Yes          | No                    | No                     |              82 |           35 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              82 |           17 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+-------------------------------------+-------------------------------------+------------------+----------------+--------------+
+|  Clock Signal  |            Enable Signal            |           Set/Reset Signal          | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+-------------------------------------+-------------------------------------+------------------+----------------+--------------+
+|  vgaClock_BUFG | driver/vSync_i_1_n_0                |                                     |                1 |              1 |         1.00 |
+|  vgaClock_BUFG | driver/hSync_i_1_n_0                |                                     |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG |                                     | divider/counter[0]_i_1__0_n_0       |                1 |              2 |         2.00 |
+|  clk_IBUF_BUFG |                                     | reset_IBUF                          |                4 |              6 |         1.50 |
+|  clk_IBUF_BUFG | mouse/ps2_signal/counter            | reset_IBUF                          |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG |                                     | driver/SR[0]                        |                3 |              7 |         2.33 |
+|  vgaClock_BUFG |                                     | driver/active_reg_inv_n_0           |                4 |              7 |         1.75 |
+|  vgaClock_BUFG | driver/hCount_reg[9]_0              |                                     |                4 |             10 |         2.50 |
+|  vgaClock_BUFG |                                     |                                     |                9 |             15 |         1.67 |
+|  clk_IBUF_BUFG | mouse/ps2_signal/CEC                |                                     |               11 |             19 |         1.73 |
+|  clk_IBUF_BUFG | sel                                 | mouse/ps2_signal/Q[0]               |                8 |             32 |         4.00 |
+|  clk_IBUF_BUFG |                                     | mouse/ps2_signal/fifo[43]_i_1_n_0   |                9 |             44 |         4.89 |
+|  clk_IBUF_BUFG | mouse/ps2_signal/buffer[43]_i_2_n_0 | mouse/ps2_signal/buffer[43]_i_1_n_0 |                7 |             44 |         6.29 |
+|  clk_IBUF_BUFG | driver/fifo_reg[42]                 |                                     |               18 |             51 |         2.83 |
+|  clk_IBUF_BUFG |                                     |                                     |               30 |             74 |         2.47 |
++----------------+-------------------------------------+-------------------------------------+------------------+----------------+--------------+
+
+

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Dec 17 11:09:07 2024
+# Process ID: 86550
+# Current directory: /home/user/paint2/paint2.runs/synth_1
+# Command line: vivado -log vgaDrawMouse.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source vgaDrawMouse.tcl
+# Log file: /home/user/paint2/paint2.runs/synth_1/vgaDrawMouse.vds
+# Journal file: /home/user/paint2/paint2.runs/synth_1/vivado.jou
+# Running On        :4795eaf7f3e0
+# Platform          :Ubuntu
+# Operating System  :Ubuntu 22.04.5 LTS
+# Processor Detail  :
+# CPU Frequency     :
+# CPU Physical cores:10
+# CPU Logical cores :10
+# Host memory       :8219 MB
+# Swap memory       :4294 MB
+# Total Virtual     :12514 MB
+# Available Virtual :9035 MB
+#-----------------------------------------------------------
+source vgaDrawMouse.tcl -notrace
